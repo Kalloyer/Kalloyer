@@ -1,6 +1,6 @@
 # Kalleu Ribeiro
 
-**Data Engineering** | Python, SQL, Snowflake, dbt
+**Data Engineering** | Python, SQL, Snowflake, dbt  
 Solutions Engineering Trainee at Dadosfera
 
 I build data pipelines and analytics products with a focus on data quality and traceability, taking data from unreliable sources to dashboards and data apps that people can trust. I also do solutions engineering (discovery, solution design and technical documentation) to turn business needs into working data solutions.
