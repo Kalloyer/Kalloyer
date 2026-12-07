@@ -18,6 +18,12 @@ I build data pipelines and analytics products with a focus on data quality and t
 - **Platform:** Docker, Kubernetes, Helm, Git, GitHub Actions (CI/CD), AWS, Oracle Cloud
 - **Applications:** FastAPI, React
 
+## Selected work
+
+[Data Engineering Showcase](https://github.com/Kalloyer/data-engineering-showcase)
+
+Technical case studies on layered data pipelines, data quality, analytics applications and architecture, illustrated with synthetic demonstrations.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/kalleu-ribeiro/)
